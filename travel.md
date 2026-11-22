@@ -108,6 +108,8 @@ permalink: /travel/
   <p>Fishing appears here when it fits naturally into that rhythm — as a way of slowing down even further, spending time with water, and connecting with people and places from a different perspective. Sometimes it’s central to the experience; other times it’s absent entirely.</p>
 
   <p>These aren’t destination guides or recommendations. They’re reflections and field notes — written for travelers who value curiosity over efficiency and depth over distance.</p>
+
+  <p>Fish and Fly, known online as FishnFly, is a metaphor for the way many anglers experience the world. We fish because of the places we want to discover, and we fly because those places are often far from home. Every destination has a story, whether it is a remote lake, a mountain stream, a coastal village, or a journey across continents.</p>
 </section>
 
 ## Suspended Trips

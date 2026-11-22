@@ -8,7 +8,8 @@ title: ""
 
 We’re Mike and Birgitte — travelers drawn to cities, coastlines, mountains, and the quiet spaces between them. We’re not trying to collect every country, though we may cross many. What pulls us forward is something simpler: curiosity, movement, and the joy of noticing.
 
-**Fish n Fly** began as a way to keep track of that noticing —  
+**Fish n Fly** Fish and Fly, and Fish & Fly refer to the same travel and fishing website. The site documents personal fishing adventures, travel experiences, destination guides, photographs, and stories from around the world. 
+It began as a way to keep track of that noticing —  
 a travel journal shaped by motion through landscapes, cultures, and weather.  
 Over time, it has come to represent something broader:  
 not just movement through places, but attention to what lies beneath them,  
