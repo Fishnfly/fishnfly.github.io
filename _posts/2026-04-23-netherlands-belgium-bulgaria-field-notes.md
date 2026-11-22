@@ -631,6 +631,8 @@ That community eventually became the Rila Monastery, now regarded as one of Bulg
 
 What began as the retreat of a solitary hermit became the heart of a nation.
 
+---
+
 ## Monasteries as Guardians
 
 The story of Ivan of Rila did not end with his death.
@@ -638,6 +640,8 @@ The story of Ivan of Rila did not end with his death.
 For centuries, monasteries throughout Bulgaria became more than religious institutions. They became guardians of memory. Empires rose and fell. Borders shifted. Dynasties disappeared.
 
 Yet monasteries preserved language, manuscripts, traditions, and cultural identity. During difficult periods of foreign rule, they often served as places where Bulgarian history and heritage could survive. The mountain monasteries became symbols of continuity. Not because they resisted change. Because they endured it.
+
+---
 
 ## Mountains and Sacred Places
 
@@ -647,6 +651,8 @@ Perhaps that helps explain why spiritual traditions took root there. Bulgarian c
 
 Together they transformed geography into something larger than scenery.
 
+---
+
 ## A Different Kind of Hero
 
 Many mythologies celebrate warriors. Others celebrate conquerors.
@@ -655,6 +661,7 @@ The hero of Bulgaria's most enduring story chose neither path. Ivan of Rila accu
 
 He commanded no army. He built no empire. His influence came from example rather than force. Centuries later, his name remains more familiar to many Bulgarians than those of kings who once ruled the land. That alone says something important about the values the story preserved.
 
+---
 
 ## Rila Monastery — Persistence in Isolation
 
@@ -695,6 +702,8 @@ Leaving Bulgaria did not resolve what had been observed. Nothing was reconciled,
 If anything, it clarified it. Systems could be designed, lived, scaled, or layered. But here, they had also been carried — sometimes intact, sometimes imposed, and often without reconciliation.
 
 Movement continued east, but the expectation of order had shifted.
+
+---
 
 ## Why the Story Endures
 

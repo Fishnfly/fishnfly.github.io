@@ -279,6 +279,8 @@ Yet Diocletian understood something many rulers struggle to accept. No empire la
 
 Diocletian’s “stop time” metaphor captures his attempt to freeze the chaos of the 3rd‑century Crisis by imposing a stable, four‑emperor system that governed the empire more efficiently for decades
 
+---
+
 ### The Palace at the Edge of the Empire
 
 After decades of governing the largest empire in the known world, Diocletian made an astonishing decision. He retired. Voluntarily. Almost unheard of among Roman emperors.
@@ -286,6 +288,8 @@ After decades of governing the largest empire in the known world, Diocletian mad
 Near his birthplace on the Dalmatian Coast, he ordered construction of a vast palace overlooking the Adriatic Sea. What survives today forms the heart of modern Split. The palace was designed as both a luxurious residence and a heavily fortified retreat. Part villa. Part fortress. Part imperial monument.
 
 Diocletian intended it to be the place where history ended for him. Instead, it became the place where history continued. 
+
+---
 
 ### The Cabbage Story
 
@@ -295,11 +299,15 @@ According to tradition, Diocletian declined. He famously replied that if they co
 
 After ruling an empire, the emperor found greater satisfaction in cultivating a garden. Power had lost its appeal. Peace had not. 
 
+---
+
 ### The Irony of Split
 
 The greatest irony is that Diocletian failed in one important goal. He tried to preserve the Roman world he knew. History had other plans. The empire eventually divided. New religions transformed society. Barbarian migrations reshaped Europe. Roman rule faded. Yet the palace endured. Refugees settled within its walls. Markets appeared. Churches replaced imperial chambers. Medieval streets emerged where Roman guards once stood. Generation after generation adapted the palace to meet contemporary needs.
 
 Today Split is not a Roman ruin. It is something far more remarkable. A living city built within an emperor's dream of permanence.
+
+---
 
 ### Why the Story Endures
 

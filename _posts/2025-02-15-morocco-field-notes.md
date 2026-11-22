@@ -48,6 +48,8 @@ The Amazigh, often called Berbers by outsiders, are among North Africa's oldest 
 
 Yet mountain villages and desert communities continued preserving customs passed from generation to generation. In many ways, their greatest legend is not a single story but the survival of a culture across centuries of change.
 
+---
+
 ## Djinn Traditions
 
 Moroccan folklore is filled with stories of Djinn, supernatural beings said to have been created from smokeless fire. Unlike angels, Djinn possess free will. They can help or mislead, protect or deceive, remain hidden or reveal themselves. Stories place them in abandoned ruins, remote caves, lonely wells, desert crossings, and places where travelers feel most vulnerable.
@@ -57,6 +59,8 @@ Many tales describe unusual sounds carried by the wind, mysterious encounters af
 While modern readers may view these stories as folklore, they often served practical purposes as well.
 
 A dangerous cave, an unreliable well, or an isolated stretch of desert became easier to remember when attached to a supernatural warning. The stories transformed caution into memory.
+
+---
 
 ## Caravan Myths
 
@@ -68,6 +72,8 @@ Stories told of phantom caravans appearing on the horizon only to vanish without
 
 The desert's immense scale blurred the line between reality and imagination. A mirage could look like a city. A sandstorm could erase entire tracks. The Sahara became a landscape uniquely capable of generating legends.
 
+---
+
 ## Lost Cities Beneath the Sands
 
 Among the most enduring Saharan stories are legends of lost cities. Some tales describe prosperous settlements swallowed by the desert after their inhabitants became greedy or abandoned sacred obligations. Others tell of forgotten kingdoms buried beneath the dunes, waiting to be rediscovered.
@@ -75,6 +81,8 @@ Among the most enduring Saharan stories are legends of lost cities. Some tales d
 These stories were reinforced by reality. Ancient caravan routes shifted. Settlements were abandoned. Ruins emerged and disappeared as the desert moved around them. 
 
 Travelers occasionally encountered remnants of earlier civilizations in places that seemed impossibly remote. As a result, myths of hidden cities persisted long after their origins were forgotten. The desert itself became a keeper of secrets.
+
+---
 
 ## Storytelling Traditions of Marrakesh
 
@@ -85,6 +93,8 @@ The performances were not simply entertainment. They were a living archive. Hist
 Each storyteller adapted the narrative, ensuring the stories remained relevant to new audiences. Long before books became common, stories traveled through memory and performance.
 
 In many respects, Marrakesh became the crossroads where Morocco's countless legends converged. Travelers arrived from distant places carrying new stories. Storytellers transformed them into part of a larger cultural tradition.
+
+---
 
 ## Transition
 
