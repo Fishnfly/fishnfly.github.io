@@ -148,9 +148,9 @@ The walking tour traced a city shaped less by belief than by negotiation. Cathol
 
 The structure itself carried its own fragility.
 
-**Leaning Buildings Pic**
-
-![Buildings](/assets/images/netherlands/buildings.webp)
+<img class="story-photo"
+src="/assets/images/netherlands/buildings.webp"
+alt="Buildings">
 
 Buildings leaned subtly, some more visibly than others—a result of shifting ground beneath foundations never meant to remain entirely stable. What appeared ordered was, in part, held in place through ongoing intervention.
 

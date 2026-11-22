@@ -408,7 +408,7 @@ The system did not emerge over time. It was established. It did not converge. It
 
 ## Istanbul — Return
 
-## **Constantinople and the Crossroads of Faith**
+## Constantinople and the Crossroads of Faith
 
 Perhaps nowhere better illustrates Turkey's layered history than Istanbul. For centuries Constantinople stood as the meeting point of Europe and Asia. Christian and Islamic traditions shaped the city's character. Empires rose and fell. Trade routes converged. Ideas traveled.
 
