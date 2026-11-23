@@ -1682,8 +1682,8 @@ Where Empires Met the Adriatic.
   href="{{ '/assets/photos/croatia/photo-002.webp' | relative_url }}"><img src="{{ '/assets/photos/croatia/photo-002.webp' | relative_url }}" loading="lazy" alt="Croatia 002"><span class="photo-label">Dubrovnik-Grebeni Rocks and Lighthouse</span></a>
   <a class="glightbox" data-gallery="croatia" data-title="Dubrovnik-Captain Candy Shop"
   href="{{ '/assets/photos/croatia/photo-003.webp' | relative_url }}"><img src="{{ '/assets/photos/croatia/photo-003.webp' | relative_url }}" loading="lazy" alt="Croatia 003"><span class="photo-label">Dubrovnik-Captain Candy Shop</span></a>
-  <a class="glightbox" data-gallery="croatia" data-title="Dubrovnik-Old Town Alleywa"
-  href="{{ '/assets/photos/croatia/photo-004.webp' | relative_url }}"><img src="{{ '/assets/photos/croatia/photo-004.webp' | relative_url }}" loading="lazy" alt="Croatia 004"><span class="photo-label">Dubrovnik-Old Town Alleywa</span></a>
+  <a class="glightbox" data-gallery="croatia" data-title="Dubrovnik-Old Town Alleyway"
+  href="{{ '/assets/photos/croatia/photo-004.webp' | relative_url }}"><img src="{{ '/assets/photos/croatia/photo-004.webp' | relative_url }}" loading="lazy" alt="Croatia 004"><span class="photo-label">Dubrovnik-Old Town Alleyway</span></a>
   <a class="glightbox" data-gallery="croatia" data-title="Dubrovnik-Stradun Main Street"
   href="{{ '/assets/photos/croatia/photo-005.webp' | relative_url }}"><img src="{{ '/assets/photos/croatia/photo-005.webp' | relative_url }}" loading="lazy" alt="Croatia 005"><span class="photo-label">Dubrovnik-Stradun Main Street</span></a>
   <a class="glightbox" data-gallery="croatia" data-title="Dubrovnik-Rector's Palace Facade "
