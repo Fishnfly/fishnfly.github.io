@@ -3,7 +3,7 @@ description: Traveling farther. Fishing better. Stories around the world.
 theme: minima
 url: "https://fishnfly.net"
 
-image: /assets/images/social/fishnfly-og1.webp
+image: /assets/images/social/fishnfly-og.webp
 
 header_pages:
   - about.md
