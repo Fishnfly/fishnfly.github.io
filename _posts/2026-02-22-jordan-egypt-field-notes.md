@@ -139,7 +139,16 @@ Mount Nebo, the reputed burial site of Moses, overlooking the Jordan Valley and 
 ![Petra](/assets/images/jordan-egypt/anchor-jordan.webp)
 
 **Day 5 · Petra**  
-Exploring Petra, a UNESCO World Heritage Site. The "rose red" city hand-sculpted from a mountain range by the Nabateans in the 3rd century BC. Walk through the "Siq," a winding canyon road leading you to, the towering Treasury building rising over 140 feet. Beyond, discover soaring temples, elaborate royal tombs, a theater, burial chambers and water channels, all remnants of a once great Nabatean culture.A full day among canyons and carved stone.  
+
+A full day exploring Petra, the legendary "Rose Red City" carved into the sandstone mountains by the Nabataeans more than 2,000 years ago. Enter through the Siq, a narrow canyon whose towering walls suddenly reveal Al-Khazneh, the Treasury, one of the ancient world's most dramatic arrivals.
+
+Yet Petra was far more than a city of tombs and monuments. The Nabataeans built their wealth by controlling the lucrative spice and incense trade that linked southern Arabia, Egypt, the Mediterranean, and lands beyond. Caravans carrying frankincense, myrrh, spices, silks, and precious goods passed through these desert mountains, paying taxes and trading in what became one of the region's great commercial centers.
+
+Standing before the Treasury, it is easy to imagine caravans arriving from Arabia laden with frankincense and myrrh. Yet the building's greatest mystery is that it was probably never a treasury at all. The elaborate façade, adorned with eagles, mythological guardians, and a goddess associated with fortune, was most likely a royal tomb. Even its famous urn inspired centuries of treasure legends, its stone surface still bearing the marks of bullets fired by those hoping riches lay hidden within. The Treasury was less a vault than a statement: a declaration that the Nabataeans had grown wealthy enough from the desert trade routes to carve their ambitions directly into the mountainside.
+
+Beyond the Treasury lies an entire city sculpted into stone: royal tombs glowing pink and gold in the afternoon sun, a large theater carved directly into the mountainside, temples, colonnaded streets, and an ingenious network of channels and cisterns that captured and stored precious water. In one of the driest regions on earth, mastery of water allowed Petra to flourish where few others could survive.
+
+Walking among its canyons and monuments, it is easy to see why Petra became one of the great wonders of the ancient world. More than a lost city, it was a hub of trade, engineering, and cultural exchange that connected distant peoples long before the modern age.Exploring Petra, a UNESCO World Heritage Site. The "rose red" city hand-sculpted from a mountain range by the Nabateans in the 3rd century BC. Walk through the "Siq," a winding canyon road leading you to, the towering Treasury building rising over 140 feet. Beyond, discover soaring temples, elaborate royal tombs, a theater, burial chambers and water channels, all remnants of a once great Nabatean culture.A full day among canyons and carved stone.  
 **Overnight:** Petra
 
 ---
